@@ -2,6 +2,6 @@
 using namespace std;
 
 int main() {
-    cout << "Hello from feature branch!";
+    cout << "Hello from master!";
     return 0;
 }
